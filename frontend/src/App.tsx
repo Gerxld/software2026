@@ -36,7 +36,7 @@ export default function App() {
           <span className={styles.logoIcon}>◈</span>
         </div>
         <p className={styles.subtitle}>
-          Pokédex con caché local &nbsp;·&nbsp; Bun + SQLite + React 19
+          Prueba tu pokedex!
         </p>
       </header>
 
